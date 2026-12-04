@@ -101,7 +101,7 @@ setup_modals <- function(input, output, session, email_config) {
           ),
           tags$div(
             class = "modal-title-text",
-            if (in_insight) "How to Use the Insights" else "How to Use the Survey Results"
+            if (in_insight) "How to Use the Survey Insights" else "How to Use the Survey Results"
           )
         ),
         tags$div(

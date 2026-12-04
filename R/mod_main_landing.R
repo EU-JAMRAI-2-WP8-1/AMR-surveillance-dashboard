@@ -96,7 +96,7 @@ main_landing_ui <- function() {
              " and policymakers to ", tags$strong("explore, compare and analyse surveillance information"),
              " across Europe."),
       tags$p("Browse each country's answers in the Survey results, or read our analysis of Europe's progress ",
-             "towards the three policy commitments of the ", council_link, " in the Insights.")
+             "towards the three policy commitments of the ", council_link, " in the Survey insights.")
     ),
     tags$h2("Where would you like to start?"),
     tags$p(class = "main-landing-subtitle",
@@ -108,12 +108,12 @@ main_landing_ui <- function() {
              c("table",  "Full answer tables, ready to export"),
              c("filter", "Filter by pathogen, resistance, culture material and country")),
         "Go to the Survey results"),
-      main_landing_big_choice("insight", "insight", "lightbulb", "Analysis", "Insights",
+      main_landing_big_choice("insight", "insight", "lightbulb", "Analysis", "Survey insights",
         "Discover our interactive and comparative analysis of the data, built around the three policy commitments of the Council Recommendation.",
         list(c("magnifying-glass-chart", "Interactive figures with their key findings"),
              c("code-compare",           "Compare countries side by side"),
              c("landmark",               "A baseline of Europe's progress")),
-        "Go to the Insights")
+        "Go to the Survey insights")
     )
   )
 
@@ -163,7 +163,7 @@ main_landing_ui <- function() {
   )
 
   insight_screen <- tags$section(class = "main-landing-screen", `data-screen` = "insight",
-    main_landing_hero(tagList(jamreye_word(), " Insights analysis"), compact = TRUE,
+    main_landing_hero(tagList(jamreye_word(), " Survey insights"), compact = TRUE,
       tags$p("Each insight combines an interactive figure with its key findings. Hover over the figures ",
              "for details and select countries to compare them side by side.")
     ),

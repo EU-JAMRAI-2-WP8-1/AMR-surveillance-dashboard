@@ -129,7 +129,7 @@ ui <- shinyUI(fluidPage(
           label = NULL,
           choiceNames = list(
             HTML('<i class="fa fa-chart-bar"></i><span class="btn-text"> Survey results</span>'),
-            HTML('<i class="fa fa-lightbulb"></i><span class="btn-text"> Insight</span>')
+            HTML('<i class="fa fa-lightbulb"></i><span class="btn-text"> Survey insights</span>')
           ),
           choiceValues = c("dashboard", "insight"),
           selected = "dashboard",
