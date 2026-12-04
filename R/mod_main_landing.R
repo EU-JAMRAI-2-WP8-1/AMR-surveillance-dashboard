@@ -173,6 +173,18 @@ main_landing_ui <- function() {
       main_landing_insight_card("tab2", "map-location-dot", 2, "Expansion of European surveillance beyond invasive infections"),
       main_landing_insight_card("tab3", "book",             3, "Use of surveillance data for national treatment guidance")
     ),
+    tags$div(class = "main-landing-why",
+      tags$h3(class = "main-landing-step-title", "Why these insights matter"),
+      tags$p("They are designed to support public health authorities in:"),
+      tags$ul(lapply(list(c("arrow-up-wide-short", "Prioritising interventions"),
+                          c("coins",               "Allocating investments"),
+                          c("users-gear",          "Designing capacity-strengthening activities"),
+                          c("landmark",            "Refining national and European policies")),
+                     function(item) tags$li(tags$i(class = paste0("fa fa-", item[1])), item[2]))),
+      tags$p("Drawn up by the human AMR surveillance task leaders and partners of EU-JAMRAI 2, this analysis ",
+             "is a first step towards a roadmap for better AMR surveillance across Europe. ",
+             "Contact us via \"Contact\" at the bottom of the menu bar.")
+    ),
     tags$div(class = "main-landing-footer", main_landing_back_button())
   )
 

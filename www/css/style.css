@@ -338,11 +338,11 @@
 }
 
 #insight-it2SubTabs > li:first-of-type > a {
-    border-radius: 24px 0 0 24px !important;
+    border-radius: 999px 0 0 999px !important;
 }
 
 #insight-it2SubTabs > li:last-of-type > a {
-    border-radius: 0 24px 24px 0 !important;
+    border-radius: 0 999px 999px 0 !important;
 }
 
 #insight-it2SubTabs > li > a:hover {
@@ -387,15 +387,15 @@
 
 /* Pill-shaped button group for view toggle */
 .view-toggle-wrapper #viewToggle .btn:first-of-type {
-    border-radius: 24px 0 0 24px !important;
+    border-radius: 999px 0 0 999px !important;
 }
 
 .view-toggle-wrapper #viewToggle .btn:last-of-type {
-    border-radius: 0 24px 24px 0 !important;
+    border-radius: 0 999px 999px 0 !important;
 }
 
 .view-toggle-wrapper #viewToggle .btn:only-of-type {
-    border-radius: 24px !important;
+    border-radius: 999px !important;
 }
 
 .view-toggle-wrapper #viewToggle .btn:hover {
@@ -434,15 +434,15 @@
 }
 
 .outer-toggle-wrapper #outerToggle .btn:first-of-type {
-    border-radius: 24px 0 0 24px !important;
+    border-radius: 999px 0 0 999px !important;
 }
 
 .outer-toggle-wrapper #outerToggle .btn:last-of-type {
-    border-radius: 0 24px 24px 0 !important;
+    border-radius: 0 999px 999px 0 !important;
 }
 
 .outer-toggle-wrapper #outerToggle .btn:only-of-type {
-    border-radius: 24px !important;
+    border-radius: 999px !important;
 }
 
 .outer-toggle-wrapper #outerToggle .btn:hover {
@@ -1660,6 +1660,47 @@ h1 {
 }
 
 .main-landing-filters-hint i {
+    color: #008aab;
+    font-size: 1.2em;
+}
+
+/* Insight screen - "Why these insights matter", below the insight cards. The
+   boxes stay plain (no fill, thin grey outline) so they don't look clickable
+   like the insight cards above them. */
+.main-landing-why {
+    margin-top: 28px;
+}
+
+.main-landing-why p {
+    color: #666;
+    margin: 0 0 12px;
+}
+
+.main-landing-why ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 14px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+}
+
+.main-landing-why li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #c4c4c4;
+    border-radius: 6px;
+    padding: 12px 14px;
+    font-weight: 600;
+    line-height: 1.35;
+    color: #005f78;
+}
+
+.main-landing-why li i {
+    flex-shrink: 0;
+    width: 1.5em;
+    text-align: center;
     color: #008aab;
     font-size: 1.2em;
 }
