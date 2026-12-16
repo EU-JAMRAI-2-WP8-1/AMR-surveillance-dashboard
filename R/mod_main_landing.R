@@ -90,17 +90,18 @@ main_landing_ui <- function() {
 
   welcome_screen <- tags$section(class = "main-landing-screen active", `data-screen` = "welcome",
     main_landing_hero(tagList("Welcome to ", jamreye_word()),
-      tags$p("JAMREYE presents ", tags$strong("current national AMR surveillance information in humans"),
-             " from the 30 EU-JAMRAI 2 partner countries. It is designed as a ",
+      tags$p("JAMREYE is a comparative framework that presents", tags$strong("national AMR surveillance information from the human sector"),
+             " from 30 European countries. It is designed as a ",
              tags$strong("tool for national and international AMR experts"),
              " and policymakers to ", tags$strong("explore, compare and analyse surveillance information"),
              " across Europe."),
-      tags$p("Browse each country's answers in the Survey results, or read our analysis of Europe's progress ",
-             "towards the three policy commitments of the ", council_link, " in the Survey insights.")
+      tags$p("The information presented in JAMREYE is based on a survey developed and conducted as part of EU-JAMRAI 2 in 2025."),
+      
+      tags$p("Browse each country's answers in the Survey results, or read our analysis of Europe's implementation status for policy commitments of the ", council_link, " in the Survey insights.")
     ),
-    tags$h2("Where would you like to start?"),
-    tags$p(class = "main-landing-subtitle",
-           "You can switch between both at any time with the buttons at the top of the menu bar."),
+    tags$h2("Where would you like to start?",  style = "margin-bottom: 20px;"),
+    #tags$p(class = "main-landing-subtitle",
+           #"You can switch between both at any time with the buttons at the top of the menu bar."),
     tags$div(class = "main-landing-big-choices",
       main_landing_big_choice("dashboard", "", "chart-bar", "Raw data", "Survey results",
         "Explore the answers of each country to the survey, on a map and bar chart or in an interactive table.",
@@ -144,12 +145,12 @@ main_landing_ui <- function() {
         )
       )
     ),
-    tags$div(class = "main-landing-filters-hint",
-      tags$i(class = "fa fa-sliders"),
-      tags$span("Once in the Survey results, narrow your selection with the filters in the menu bar: ",
-                tags$strong("culture material"), ", ", tags$strong("pathogens"), ", ",
-                tags$strong("resistances"), " and ", tags$strong("countries"), ".")
-    ),
+    #tags$div(class = "main-landing-filters-hint",
+     # tags$i(class = "fa fa-sliders"),
+      #tags$span("Once in the Survey results, narrow your selection with the filters in the menu bar: ",
+       #         tags$strong("culture material"), ", ", tags$strong("pathogens"), ", ",
+        #        tags$strong("resistances"), " and ", tags$strong("countries"), ".")
+    #),
     tags$div(class = "main-landing-footer",
       main_landing_back_button(),
       tags$div(
@@ -164,7 +165,8 @@ main_landing_ui <- function() {
 
   insight_screen <- tags$section(class = "main-landing-screen", `data-screen` = "insight",
     main_landing_hero(tagList(jamreye_word(), " Survey insights"), compact = TRUE,
-      tags$p("Each insight combines an interactive figure with its key findings. Hover over the figures ",
+      tags$p("Explore Europe's implementation status for selected policy commitments from the", council_link),
+      tags$p("Each insight combines an interactive figure with its key findings. Hover over the figures",
              "for details and select countries to compare them side by side.")
     ),
     tags$h3(class = "main-landing-step-title", "Choose an insight"),
@@ -175,15 +177,13 @@ main_landing_ui <- function() {
     ),
     tags$div(class = "main-landing-why",
       tags$h3(class = "main-landing-step-title", "Why these insights matter"),
-      tags$p("They are designed to support public health authorities in:"),
+      tags$p("These insights enables identification of key surveillance gaps at both national and European levels, thereby supporting public health authorities in:"),
       tags$ul(lapply(list(c("arrow-up-wide-short", "Prioritising interventions"),
                           c("coins",               "Allocating investments"),
                           c("users-gear",          "Designing capacity-strengthening activities"),
                           c("landmark",            "Refining national and European policies")),
                      function(item) tags$li(tags$i(class = paste0("fa fa-", item[1])), item[2]))),
-      tags$p("Drawn up by the human AMR surveillance task leaders and partners of EU-JAMRAI 2, this analysis ",
-             "is a first step towards a roadmap for better AMR surveillance across Europe. ",
-             "Contact us via \"Contact\" at the bottom of the menu bar.")
+      tags$p("This analysis, made within EU-JAMRAI 2, is a first step towards a roadmap for strengthened AMR surveillance across Europe.",)
     ),
     tags$div(class = "main-landing-footer", main_landing_back_button())
   )
